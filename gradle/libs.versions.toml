@@ -1,0 +1,60 @@
+[versions]
+agp = "9.5.3"
+kotlin = "2.5.0"
+ksp = "2.3.16"
+composeBom = "2026.12.00"
+activity = "1.13.1"
+lifecycle = "2.11.1"
+camerax = "1.7.0"
+mediapipe = "1.5.0"
+room = "2.8.5"
+work = "2.12.0"
+serialization = "1.13.0"
+coroutines = "1.11.0"
+lottie = "6.7.1"
+konfetti = "2.2.0"
+coil = "3.7.0"
+maplibre = "13.8.1"
+playFitness = "21.3.0"
+junit = "4.13.2"
+robolectric = "4.18.1"
+testCore = "1.7.0"
+testRunner = "1.7.0"
+testExt = "1.3.0"
+
+[libraries]
+androidx-test-runner = { module = "androidx.test:runner", version.ref = "testRunner" }
+androidx-test-ext = { module = "androidx.test.ext:junit", version.ref = "testExt" }
+compose-bom = { module = "androidx.compose:compose-bom", version.ref = "composeBom" }
+compose-ui = { module = "androidx.compose.ui:ui" }
+compose-material3 = { module = "androidx.compose.material3:material3" }
+compose-icons = { module = "androidx.compose.material:material-icons-extended" }
+activity-compose = { module = "androidx.activity:activity-compose", version.ref = "activity" }
+lifecycle-compose = { module = "androidx.lifecycle:lifecycle-viewmodel-compose", version.ref = "lifecycle" }
+lifecycle-runtime = { module = "androidx.lifecycle:lifecycle-runtime-compose", version.ref = "lifecycle" }
+camera-camera2 = { module = "androidx.camera:camera-camera2", version.ref = "camerax" }
+camera-lifecycle = { module = "androidx.camera:camera-lifecycle", version.ref = "camerax" }
+camera-view = { module = "androidx.camera:camera-view", version.ref = "camerax" }
+mediapipe-vision = { module = "com.google.mediapipe:tasks-vision", version.ref = "mediapipe" }
+room-runtime = { module = "androidx.room:room-runtime", version.ref = "room" }
+room-ktx = { module = "androidx.room:room-ktx", version.ref = "room" }
+room-compiler = { module = "androidx.room:room-compiler", version.ref = "room" }
+work-runtime = { module = "androidx.work:work-runtime", version.ref = "work" }
+serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "serialization" }
+coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "coroutines" }
+lottie = { module = "com.airbnb.android:lottie-compose", version.ref = "lottie" }
+konfetti = { module = "nl.dionsegijn:konfetti-compose", version.ref = "konfetti" }
+coil = { module = "io.coil-kt.coil3:coil-compose", version.ref = "coil" }
+maplibre = { module = "org.maplibre.gl:android-sdk-opengl", version.ref = "maplibre" }
+play-fitness = { module = "com.google.android.gms:play-services-fitness", version.ref = "playFitness" }
+junit = { module = "junit:junit", version.ref = "junit" }
+robolectric = { module = "org.robolectric:robolectric", version.ref = "robolectric" }
+androidx-test-core = { module = "androidx.test:core", version.ref = "testCore" }
+coroutines-test = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-test", version.ref = "coroutines" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }

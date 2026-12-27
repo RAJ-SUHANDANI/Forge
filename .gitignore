@@ -1,0 +1,10 @@
+.gradle/
+build/
+local.properties
+.kotlin/
+.idea/
+*.jks
+keystore.properties
+
+# Built app: over GitHub's 100 MB file limit
+*.apk

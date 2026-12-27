@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Only in the test version: the emulator has no step sensor, so test scripts send step counts here. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application><receiver android:name="app.forge.TestSteps" android:exported="true"><intent-filter><action android:name="app.forge.STEPS" /></intent-filter></receiver></application>
+</manifest>
